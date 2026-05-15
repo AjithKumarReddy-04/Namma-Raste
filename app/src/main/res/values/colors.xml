@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="saffron">#E87722</color>
+    <color name="deep_navy">#1A1A2E</color>
+    
+    <!-- Status Colors -->
+    <color name="status_submitted">#64B5F6</color>
+    <color name="status_under_review">#FFD54F</color>
+    <color name="status_wip">#FF8A65</color>
+    <color name="status_resolved">#81C784</color>
+
+    <!-- Severity Colors -->
+    <color name="severity_high">#EF5350</color>
+    <color name="severity_medium">#FFA726</color>
+    <color name="severity_low">#66BB6A</color>
+</resources>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.ajith.nammaraste.ui.home.HomeFragment"
+        android:label="Home">
+        <action
+            android:id="@+id/action_homeFragment_to_captureFragment"
+            app:destination="@id/captureFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/captureFragment"
+        android:name="com.ajith.nammaraste.ui.capture.CaptureFragment"
+        android:label="Capture Fault" />
+
+    <fragment
+        android:id="@+id/trackerFragment"
+        android:name="com.ajith.nammaraste.ui.tracker.TrackerFragment"
+        android:label="Track Status" />
+
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.ajith.nammaraste.ui.history.HistoryFragment"
+        android:label="History">
+        <action
+            android:id="@+id/action_historyFragment_to_trackerFragment"
+            app:destination="@id/trackerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/adminLoginFragment"
+        android:name="com.ajith.nammaraste.ui.admin.AdminLoginFragment"
+        android:label="Admin Login">
+        <action
+            android:id="@+id/action_adminLoginFragment_to_adminDashboardFragment"
+            app:destination="@id/adminDashboardFragment"
+            app:popUpTo="@id/adminLoginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/adminDashboardFragment"
+        android:name="com.ajith.nammaraste.ui.admin.AdminDashboardFragment"
+        android:label="Admin Dashboard" />
+
+</navigation>
